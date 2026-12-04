@@ -1,0 +1,20 @@
+{
+  "name": "mdutils",
+  "package": "mdutils",
+  "version": "1.0.0",
+  "title": "مكتبة mdutils — مكتبة mdutils للغة APL للغة APL",
+  "description": "مكتبة mdutils للغة APL. كلمات عربية للغة APL تلف حزمة mdutils.",
+  "entry": "mdutils_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mdutils"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mdutils"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mdutils"
+}
