@@ -3,7 +3,7 @@
  "package": "mdutils",
  "version": "1.0.0",
  "title": "مكتبة mdutils للغة APL",
- "description": "مكتبة mdutils للغة APL. كلمات عربية للغة APL تلف حزمة mdutils.",
+ "description": "إنشاء ملفات Markdown من داخل الشيفرة بأسماء عربية: الجداول وصفوفها.",
  "entry": "mdutils_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
